@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: nhs_raw
+    database: ena-analytics-999
+    schema: nhs_raw
+    tables:
+      - name: epd_monthly
+        description: "Monthly NHS England prescribing totals by region, ICB and BNF chapter (Nov 2024 to Oct 2026), aggregated via the NHSBSA API."
+      - name: epd_products
+        description: "England-level prescribing totals per product per month (Nov 2025 to Oct 2026)."
