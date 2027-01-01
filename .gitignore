@@ -1,0 +1,6 @@
+.venv/
+nhs_prescribing/target/
+nhs_prescribing/logs/
+nhs_prescribing/dbt_packages/
+.DS_Store
+data/
